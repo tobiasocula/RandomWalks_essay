@@ -1,8 +1,8 @@
 % Voorbeeld van correlated random walk
 
 % Bepaal aantal stappen per pad (n) en aantal paden (k)
-n = 1000;
-k = 10;
+n = 5000;
+k = 5;
 
 % Bepaal standaardafwijking
 sigma = 0.2;

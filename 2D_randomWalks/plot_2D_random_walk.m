@@ -17,7 +17,7 @@ for j = 1:k
     y = all_y(j,:);
 
     % Huidig pad plotten
-    plot(x, y);
+    plot(x, y, LineWidth=1);
 
     % Juiste verhouding voor de as kiezen
     axis([-10+min_x 10+max_x -10+min_y 10+max_y])
