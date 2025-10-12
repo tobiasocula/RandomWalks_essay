@@ -9,8 +9,8 @@ Here are some cool screenshots from the simulating in Matlab.
 
 #### Correlated random walk starting at (0, 0)
 
-![alt text](image_2D.png)
+![alt text](image.png)
 
-### Generic 3D random walk starting at (0, 0, 0)
+#### Generic 3D random walk starting at (0, 0, 0)
 
-![alt text](image_3D.png)
+![alt text](<Screenshot 2025-10-12 155941.png>)
